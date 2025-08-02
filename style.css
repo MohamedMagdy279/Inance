@@ -1,0 +1,393 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+  border: none;
+  text-decoration: none;
+}
+
+:root {
+  --bg-light-blue: #d1e3ff;
+  --blue: #007bff;
+  --orange: #ff8a1d;
+  --grey: #4f4f4f;
+}
+body {
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--bg-light-blue);
+}
+h1 {
+  color: var(--blue);
+  font-size: 1.5em;
+  margin: 20px 10px;
+}
+
+nav ul {
+  display: flex;
+  gap: 10px;
+  text-transform: capitalize;
+  margin: 15px;
+}
+nav ul li:first-of-type {
+  color: var(--blue);
+}
+/* why should i use full class name?
+FIXME
+ */
+nav ul .fa-bars {
+  display: none;
+}
+header a:visited {
+  color: inherit;
+}
+.hero {
+  display: flex;
+  /*
+  man not in center 
+  FIXME
+  justify-content: center;
+  align-items: center; */
+  width: 100%;
+  background-color: var(--bg-light-blue);
+}
+.info {
+  padding-left: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.info img {
+  display: flex;
+  justify-content: center;
+}
+.info h2 {
+  max-width: 40%;
+  color: var(--blue);
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+.info p {
+  max-width: 70%;
+  color: var(--grey);
+}
+.info button {
+  background-color: var(--orange);
+  margin: 20px 10px;
+  width: 180px;
+  height: 40px;
+  color: white;
+  font-family: 400;
+  font-size: 20px;
+}
+.info button:hover {
+  background-color: transparent;
+  color: var(--orange);
+  border: 1px solid var(--orange);
+}
+.cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: 100%;
+  height: 200px;
+  gap: 20px;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  background-color: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  width: 350px;
+  transition: 0.5s;
+}
+.card i {
+  font-size: 25px;
+}
+
+.card:nth-child(2) {
+  background-color: var(--orange);
+  color: white;
+}
+.first:hover,
+.third:hover {
+  background-color: var(--orange);
+  color: white;
+}
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  gap: 40px;
+}
+.about-about {
+  display: flex;
+  flex-direction: column;
+  margin: 40px;
+  padding: 20px;
+  width: 60%;
+}
+.about-about button:hover {
+  background-color: white;
+  color: var(--blue);
+  border: 2px solid var(--blue);
+}
+.about-about h2 {
+  margin: 10px;
+}
+.about-about p {
+  line-height: 20px;
+  margin: 10px;
+}
+.about-about button {
+  width: 120px;
+  height: 40px;
+  border-radius: 5px;
+  background-color: var(--blue);
+  color: white;
+  font-size: 15px;
+  margin: 10px;
+  font-weight: bold;
+}
+
+.img-about img {
+  width: 80%;
+}
+.more {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+  background-color: var(--bg-light-blue);
+}
+.more h2 {
+  color: var(--blue);
+  margin-bottom: 10px;
+}
+.more p {
+  color: var(--grey);
+  margin-bottom: 10px;
+}
+.more-info button {
+  background-color: var(--orange);
+  color: white;
+  width: 180px;
+  height: 40px;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.more img {
+  margin: 40px;
+  width: 500px;
+  height: 600px;
+}
+.more-info button:hover {
+  background-color: transparent;
+  color: var(--orange);
+  border: 1px solid var(--orange);
+}
+.services h2 {
+  margin: 20px;
+  text-align: center;
+}
+
+.services-cards {
+  height: 300px;
+  display: flex;
+  gap: 5px;
+}
+.services-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  background-color: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  margin: 20px;
+  height: 250px;
+  transition: 0.5s;
+}
+.services-card i {
+  font-size: 40px;
+}
+.services-card p {
+  text-align: center;
+}
+.services-card:hover {
+  background-color: var(--orange);
+  color: white;
+}
+
+.view {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.view button {
+  width: 160px;
+  height: 40px;
+  color: white;
+  background-color: var(--blue);
+  font-weight: bold;
+}
+.view button:hover {
+  background-color: transparent;
+  color: var(--blue);
+  border: 1px solid var(--blue);
+}
+
+.contacts {
+  display: flex;
+  margin-top: 20px;
+  justify-content: center;
+}
+.contacts .form {
+  display: flex;
+  flex-direction: column;
+}
+.contacts .form input {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  height: 40px;
+  padding: 10px;
+}
+
+.contacts .form button,
+.contacts .form h2 {
+  margin: 20px;
+}
+
+.contacts .form input {
+  margin-top: 10px;
+  margin-right: 20px;
+}
+
+.contacts .form input:last-of-type {
+  height: 100px;
+  width: 300px;
+}
+
+.contacts .form button {
+  width: 120px;
+  height: 40px;
+  background-color: var(--blue);
+  color: white;
+  font-weight: bold;
+}
+.contacts .form button:hover {
+  background-color: transparent;
+  color: var(--blue);
+  border: 1px solid var(--blue);
+}
+.contacts iframe {
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  width: 500px;
+  height: 400px;
+}
+footer {
+  text-align: center;
+  background-color: #0a0f43;
+  padding: 20px;
+  color: white;
+}
+
+@media (max-width: 770px) {
+  nav ul .fa-bars {
+    display: inline-block;
+    color: var(--blue);
+    font-size: 25px;
+  }
+  nav ul li {
+    display: none;
+  }
+  .hero {
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+  }
+  .hero .info {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .cards {
+    display: flex;
+    width: 100%;
+    height: 100%;
+  }
+  .card {
+    width: 80%;
+    height: 200px;
+  }
+  .about {
+    display: flex;
+    flex-direction: column;
+  }
+  .about-about {
+    margin: 10px;
+    width: 600px;
+  }
+  .img-about img {
+    display: flex;
+    margin: auto;
+  }
+  .more {
+    height: 600px;
+  }
+  .more img {
+    display: none;
+  }
+  .more-info {
+    margin: 40px;
+  }
+  .services-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+  .services-card {
+    width: 350px;
+  }
+  .contacts {
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+  }
+  .view {
+    position: relative;
+    top: 300px;
+  }
+  .contacts {
+    position: relative;
+    top: 250px;
+    display: flex;
+    align-items: center;
+  }
+  .contacts .form form {
+    width: 500px;
+  }
+  .contacts .form input {
+    width: 100%;
+  }
+  .contacts .form form input:last-of-type {
+    width: 100%;
+  }
+  footer {
+    position: relative;
+    bottom: -300px;
+  }
+}
